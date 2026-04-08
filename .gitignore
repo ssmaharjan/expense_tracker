@@ -1,0 +1,5 @@
+expenses.json
+test_expenses.json
+__pycache__/
+*.pyc
+venv/
